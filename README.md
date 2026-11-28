@@ -10,7 +10,8 @@ The project explores 3D modeling, material design, lighting, and rendering using
 
 The following image shows the completed Solar System model.
 
-![Solar System Model](images/solar_system.png)
+<img width="1126" height="767" alt="image" src="https://github.com/user-attachments/assets/bea25843-aad5-4261-be92-e42983d8895f" />
+
 
 ## Solar System Components
 
@@ -74,9 +75,6 @@ Its material uses an **Emission Shader** to produce a self-illuminating appearan
 - **Emission Shader:** Self-illumination of the Sun.
 - **Point Light:** Central illumination of the planetary system.
 - **Hexadecimal Color Values:** Planetary material customization.
-
-<img width="1126" height="767" alt="image" src="https://github.com/user-attachments/assets/102ba8af-b4f0-4f2c-adcd-37c9e1930eb0" />
-
 
 ## Project Structure
 
